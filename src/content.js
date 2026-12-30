@@ -1,0 +1,98 @@
+export const CONTENT = {
+  pt: {
+    title: 'BeautyHairPortugal — Penteados de noiva',
+    description: 'BeautyHairPortugal — penteados de noiva em Lisboa, Mafra e Setúbal.',
+    skip: 'Saltar para o conteúdo',
+    nav: { about: 'Sobre', services: 'Serviços', gallery: 'Galeria', process: 'Como funciona', book: 'Marcar' },
+    menu: 'Menu',
+    language: 'Idioma',
+    hero: {
+      eyebrow: 'Lisboa · Mafra · Setúbal',
+      title: 'Penteados de noiva,',
+      accent: 'com calma e intenção.',
+      text: 'Um penteado pensado para si, para o seu vestido e para o dia inteiro. Onde estiver a preparar-se, vamos ter consigo.',
+      whatsapp: 'Marcar pelo WhatsApp',
+      instagram: 'Ver no Instagram',
+    },
+    about: {
+      title: 'Uma manhã tranquila antes do sim',
+      text: 'O dia do casamento começa muito antes da cerimónia. Queremos que esse começo seja sereno: tempo para conversar, para ajustar cada detalhe e para se reconhecer ao espelho.',
+      points: ['Natural e fiel ao seu estilo', 'Pensado para durar até à festa', 'No local onde se prepara'],
+    },
+    services: {
+      title: 'Serviços',
+      items: [
+        { name: 'Prova de penteado', text: 'Experimentamos ideias com calma, com o véu e os acessórios, até encontrar o penteado certo.' },
+        { name: 'Dia do casamento', text: 'O penteado escolhido, feito no local onde se prepara, e a colocação do véu ou dos acessórios.' },
+        { name: 'Madrinhas e convidadas', text: 'Penteados para quem a acompanha, em harmonia com o seu.' },
+      ],
+    },
+    gallery: { title: 'Galeria', text: 'Apanhados, semi-apanhados e ondas soltas.', soon: 'Fotografia em breve', alt: 'Penteado de noiva' },
+    process: {
+      title: 'Como funciona',
+      steps: [
+        { name: 'Conversa', text: 'Envie a data, o local e o que imagina, por WhatsApp ou Instagram.' },
+        { name: 'Disponibilidade', text: 'Confirmamos a data e explicamos valores e condições.' },
+        { name: 'Prova', text: 'Testamos o penteado e afinamos os detalhes.' },
+        { name: 'O grande dia', text: 'Chegamos à hora combinada. O resto é desfrutar.' },
+      ],
+    },
+    areas: { title: 'Onde trabalhamos', text: 'Deslocações para casamentos nas zonas de:', names: ['Lisboa', 'Mafra', 'Setúbal'] },
+    contact: {
+      title: 'Vamos falar do seu dia?',
+      text: 'Diga-nos a data e o local do casamento. As marcações são feitas por WhatsApp ou Instagram.',
+      whatsapp: 'Enviar mensagem no WhatsApp',
+      instagram: 'Mensagem no Instagram',
+      message: 'Olá! Gostaria de saber a disponibilidade para um penteado de noiva. Data: … Local: …',
+    },
+    footer: 'Penteados de noiva em Lisboa, Mafra e Setúbal.',
+  },
+  en: {
+    title: 'BeautyHairPortugal — Bridal hairstyling',
+    description: 'BeautyHairPortugal — bridal hairstyling in Lisbon, Mafra and Setúbal.',
+    skip: 'Skip to content',
+    nav: { about: 'About', services: 'Services', gallery: 'Gallery', process: 'How it works', book: 'Book' },
+    menu: 'Menu',
+    language: 'Language',
+    hero: {
+      eyebrow: 'Lisbon · Mafra · Setúbal',
+      title: 'Bridal hair,',
+      accent: 'calm and considered.',
+      text: 'A hairstyle designed around you, your dress and the whole day. Wherever you are getting ready, we come to you.',
+      whatsapp: 'Book on WhatsApp',
+      instagram: 'See Instagram',
+    },
+    about: {
+      title: 'A quiet morning before “I do”',
+      text: 'The wedding day begins long before the ceremony. We want that beginning to be serene: time to talk, to adjust every detail and to recognise yourself in the mirror.',
+      points: ['Natural and true to your style', 'Made to last into the party', 'Where you are getting ready'],
+    },
+    services: {
+      title: 'Services',
+      items: [
+        { name: 'Hair trial', text: 'We try ideas without rushing, with your veil and accessories, until we find the right style.' },
+        { name: 'Wedding day', text: 'Your chosen hairstyle, done where you are getting ready, with veil or accessories placed.' },
+        { name: 'Bridesmaids and guests', text: 'Hairstyles for those beside you, in harmony with yours.' },
+      ],
+    },
+    gallery: { title: 'Gallery', text: 'Updos, half-up styles and loose waves.', soon: 'Photo coming soon', alt: 'Bridal hairstyle' },
+    process: {
+      title: 'How it works',
+      steps: [
+        { name: 'Say hello', text: 'Send your date, venue and ideas on WhatsApp or Instagram.' },
+        { name: 'Availability', text: 'We confirm the date and explain prices and terms.' },
+        { name: 'Trial', text: 'We test the hairstyle and refine the details.' },
+        { name: 'The big day', text: 'We arrive at the agreed time. You just enjoy it.' },
+      ],
+    },
+    areas: { title: 'Where we work', text: 'We travel to weddings around:', names: ['Lisbon', 'Mafra', 'Setúbal'] },
+    contact: {
+      title: 'Shall we talk about your day?',
+      text: 'Tell us your wedding date and venue. Bookings are made on WhatsApp or Instagram.',
+      whatsapp: 'Send a WhatsApp message',
+      instagram: 'Message on Instagram',
+      message: 'Hello! I would like to check availability for bridal hairstyling. Date: … Venue: …',
+    },
+    footer: 'Bridal hairstyling in Lisbon, Mafra and Setúbal.',
+  },
+};

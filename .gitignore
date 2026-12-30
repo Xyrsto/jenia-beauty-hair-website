@@ -1,0 +1,30 @@
+# Claude and AI agent files
+.claude/
+.claude.json
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.agents/
+.mcp.json
+
+# Skills
+skills/
+.skills/
+skills-lock.json
+
+# graphify output
+graphify-out/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+dist/
