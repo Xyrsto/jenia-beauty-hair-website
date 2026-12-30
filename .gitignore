@@ -28,3 +28,7 @@ graphify-out/
 # Node
 node_modules/
 dist/
+
+# Cloudflare local files
+.dev.vars*
+.wrangler/

@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { MotionConfig, motion } from 'framer-motion';
 import Carousel from './Carousel.jsx';
 import { CONTENT } from './content.js';
-import { INSTAGRAM, PHOTOS, WHATSAPP } from './config.js';
+import { INSTAGRAM, PHOTOS } from './config.js';
 
 const SECTIONS = ['about', 'services', 'gallery', 'process'];
 
@@ -53,7 +53,7 @@ export default function App() {
   const [open, setOpen] = useState(false);
   const t = CONTENT[lang];
 
-  const whatsappUrl = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t.contact.message)}`;
+  const whatsappUrl = `/whatsapp?lang=${lang}`; // handled by worker/index.js
   const instagramUrl = `https://instagram.com/${INSTAGRAM}`;
 
   useEffect(() => {

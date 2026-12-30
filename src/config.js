@@ -1,7 +1,6 @@
 // Contactos e fotografias. Substituir antes de publicar o site.
 
-// Número com indicativo, só dígitos (ex.: 3519XXXXXXXX).
-export const WHATSAPP = '351000000000';
+// O número de WhatsApp não fica no código: é o secret WHATSAPP na Cloudflare.
 
 // Nome de utilizador do Instagram, sem @.
 export const INSTAGRAM = 'beautyhairportugal';
