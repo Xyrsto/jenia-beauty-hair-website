@@ -69,7 +69,10 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 .sand { background: var(--sand); }
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2.5rem; }
-.card { background: var(--cream); border-radius: 999px 999px 8px 8px; padding: 5rem 2rem 2rem; text-align: center; }
+.card { background: var(--cream); border-radius: 999px 999px 8px 8px; padding: 5rem 2rem 2rem; text-align: center; height: 100%; }
+.price { font: 400 2.6rem/1 var(--serif); font-variant-numeric: lining-nums; color: var(--terracotta); margin-bottom: 1.5rem; }
+.card li { border-top: 1px solid var(--line); padding: 0.75rem 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+.guests { height: auto; max-width: 30rem; margin: 1.25rem auto 0; border-radius: 8px; padding-top: 2.5rem; }
 
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2.5rem; }
 
@@ -79,8 +82,12 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .steps li { border-top: 1px solid rgb(246 241 234 / 0.35); padding-top: 1.25rem; counter-increment: step; }
 .steps li::before { content: '0' counter(step); font: italic 1.4rem var(--serif); }
 
-.areas { text-align: center; }
-.areas ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 3rem; font: italic 400 clamp(2.2rem, 6vw, 4rem) var(--serif); color: var(--terracotta); }
+.areas { max-width: 40rem; text-align: center; }
+.areas p { margin-bottom: 1rem; }
+.areas ul { border-top: 1px solid var(--line); }
+.areas li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 1.5rem; padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+.areas h3 { font-size: 2rem; margin: 0; }
+.areas span { font-weight: 400; color: var(--ink); }
 
 .terracotta { background: var(--terracotta); color: #fff; text-align: center; }
 .terracotta p { color: #fbeee7; max-width: 34rem; margin-inline: auto; }

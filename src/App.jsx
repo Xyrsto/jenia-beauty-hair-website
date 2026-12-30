@@ -35,6 +35,18 @@ function Photo({ src, alt, label, className = '' }) {
   );
 }
 
+function Pack({ name, price, features }) {
+  return (
+    <>
+      <h3>{name}</h3>
+      <p className="price">{price}</p>
+      <ul>
+        {features.map((feature) => <li key={feature}>{feature}</li>)}
+      </ul>
+    </>
+  );
+}
+
 function External({ href, className, children }) {
   return (
     <a href={href} className={className} target="_blank" rel="noreferrer">
@@ -122,13 +134,15 @@ export default function App() {
           <div className="wrap">
             <Reveal><h2>{t.services.title}</h2></Reveal>
             <div className="cards">
-              {t.services.items.map((item, i) => (
+              {t.services.packs.map((pack, i) => (
                 <Reveal key={i} delay={i * 0.1} className="card">
-                  <h3>{item.name}</h3>
-                  <p>{item.text}</p>
+                  <Pack {...pack} />
                 </Reveal>
               ))}
             </div>
+            <Reveal className="card guests">
+              <Pack {...t.services.guests} />
+            </Reveal>
           </div>
         </section>
 
@@ -166,8 +180,15 @@ export default function App() {
           <Reveal>
             <h2>{t.areas.title}</h2>
             <p>{t.areas.text}</p>
+          </Reveal>
+          <Reveal delay={0.1}>
             <ul>
-              {t.areas.names.map((name) => <li key={name}>{name}</li>)}
+              {t.areas.places.map((place) => (
+                <li key={place.name}>
+                  <h3>{place.name}</h3>
+                  <span>{place.note}</span>
+                </li>
+              ))}
             </ul>
           </Reveal>
         </section>
