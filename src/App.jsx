@@ -3,16 +3,9 @@ import { MotionConfig, motion } from 'framer-motion';
 import Carousel from './Carousel.jsx';
 import { CONTENT } from './content.js';
 import { INSTAGRAM, PHOTOS } from './config.js';
+import { HTML_LANG, PATHS } from './seo.js';
 
 const SECTIONS = ['about', 'services', 'gallery', 'process'];
-
-function initialLang() {
-  try {
-    return localStorage.getItem('lang') === 'en' ? 'en' : 'pt';
-  } catch {
-    return 'pt';
-  }
-}
 
 function Reveal({ children, delay = 0, className }) {
   return (
@@ -48,23 +41,17 @@ function External({ href, className, children }) {
   );
 }
 
-export default function App() {
-  const [lang, setLang] = useState(initialLang);
+export default function App({ lang }) {
   const [open, setOpen] = useState(false);
   const t = CONTENT[lang];
 
   const whatsappUrl = `/whatsapp?lang=${lang}`; // handled by worker/index.js
   const instagramUrl = `https://instagram.com/${INSTAGRAM}`;
 
+  // The built pages already carry these; this covers the dev server.
   useEffect(() => {
-    document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en';
+    document.documentElement.lang = HTML_LANG[lang];
     document.title = t.title;
-    document.querySelector('meta[name="description"]')?.setAttribute('content', t.description);
-    try {
-      localStorage.setItem('lang', lang);
-    } catch {
-      /* private mode: the choice lasts for this visit only */
-    }
   }, [lang, t]);
 
   return (
@@ -82,9 +69,9 @@ export default function App() {
           </nav>
           <div className="lang" role="group" aria-label={t.language}>
             {['pt', 'en'].map((code) => (
-              <button key={code} type="button" aria-pressed={lang === code} onClick={() => setLang(code)}>
+              <a key={code} href={PATHS[code]} hrefLang={HTML_LANG[code]} aria-current={lang === code ? 'true' : undefined}>
                 {code.toUpperCase()}
-              </button>
+              </a>
             ))}
           </div>
           <button type="button" className="toggle" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
@@ -100,7 +87,7 @@ export default function App() {
             {PHOTOS.hero && <img src={PHOTOS.hero} alt={t.hero.photoAlt} fetchPriority="high" />}
           </div>
           <div className="wrap">
-            <motion.div className="hero-text" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9 }}>
+            <div className="hero-text">
               <p className="eyebrow">{t.hero.eyebrow}</p>
               <h1>{t.hero.title} <em>{t.hero.accent}</em></h1>
               <p className="lead">{t.hero.text}</p>
@@ -108,7 +95,7 @@ export default function App() {
                 <External href={whatsappUrl} className="btn">{t.hero.whatsapp}</External>
                 <External href={instagramUrl} className="btn ghost">{t.hero.instagram}</External>
               </div>
-            </motion.div>
+            </div>
           </div>
         </section>
 

@@ -1,7 +1,7 @@
 export const CONTENT = {
   pt: {
-    title: 'BeautyHairPortugal — Penteados de noiva',
-    description: 'BeautyHairPortugal — penteados de noiva em Lisboa, Mafra e Setúbal.',
+    title: 'Penteados de Noiva em Lisboa, Mafra e Setúbal | BeautyHairPortugal',
+    description: 'Penteados de noiva em Lisboa, Mafra e Setúbal: apanhados, semi-apanhados e ondas, com prova. Packs desde €160. Marcações por WhatsApp e Instagram.',
     skip: 'Saltar para o conteúdo',
     nav: { about: 'Sobre', services: 'Serviços', gallery: 'Galeria', process: 'Como funciona', book: 'Marcar' },
     menu: 'Menu',
@@ -30,7 +30,7 @@ export const CONTENT = {
       ],
       guests: { name: 'Convidadas & Madrinhas', price: '€60', features: ['Penteado personalizado no dia do evento', 'Inclui preparação, styling e fixação'] },
     },
-    gallery: { title: 'Galeria', text: 'Apanhados, semi-apanhados e ondas soltas.', alt: 'Penteado de noiva', previous: 'Foto anterior', next: 'Foto seguinte', photo: 'Foto' },
+    gallery: { title: 'Galeria', text: 'Apanhados, semi-apanhados e ondas soltas.', alt: 'Penteado de noiva', alts: ['Semi-apanhado com ondas e flores naturais', 'Apanhado baixo polido com nó torcido', 'Semi-apanhado com trança, ondas e travessão dourado', 'Noiva com semi-apanhado entrançado, ao lado do noivo', 'Noiva a ver o semi-apanhado ao espelho', 'Semi-apanhado com torcidos e caracóis a ser finalizado'], previous: 'Foto anterior', next: 'Foto seguinte', photo: 'Foto' },
     process: {
       title: 'Como funciona',
       steps: [
@@ -51,8 +51,8 @@ export const CONTENT = {
     footer: 'Penteados de noiva em Lisboa, Mafra e Setúbal.',
   },
   en: {
-    title: 'BeautyHairPortugal — Bridal hairstyling',
-    description: 'BeautyHairPortugal — bridal hairstyling in Lisbon, Mafra and Setúbal.',
+    title: 'Bridal Hairstylist in Lisbon, Mafra and Setúbal | BeautyHairPortugal',
+    description: 'Bridal hair in Lisbon, Mafra and Setúbal: updos, half-up styles and waves, with a hair trial. Packages from €160. Book on WhatsApp or Instagram.',
     skip: 'Skip to content',
     nav: { about: 'About', services: 'Services', gallery: 'Gallery', process: 'How it works', book: 'Book' },
     menu: 'Menu',
@@ -81,7 +81,7 @@ export const CONTENT = {
       ],
       guests: { name: 'Guests & Bridesmaids', price: '€60', features: ['Personalised hairstyle on the day of the event', 'Includes preparation, styling and setting'] },
     },
-    gallery: { title: 'Gallery', text: 'Updos, half-up styles and loose waves.', alt: 'Bridal hairstyle', previous: 'Previous photo', next: 'Next photo', photo: 'Photo' },
+    gallery: { title: 'Gallery', text: 'Updos, half-up styles and loose waves.', alt: 'Bridal hairstyle', alts: ['Half-up waves with fresh flowers', 'Sleek low bun with a twisted knot', 'Half-up braid with waves and a golden hair comb', 'Bride with a braided half-up style beside the groom', 'Bride checking her half-up style in a mirror', 'Half-up twists and curls being finished'], previous: 'Previous photo', next: 'Next photo', photo: 'Photo' },
     process: {
       title: 'How it works',
       steps: [

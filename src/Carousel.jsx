@@ -79,7 +79,7 @@ export default function Carousel({ photos, labels, start = 0 }) {
                 style={{ '--ratio': photo.w / photo.h }}
                 aria-hidden={copy !== 1}
               >
-                <img src={photo.src} alt={`${labels.alt} ${i + 1}`} width={photo.w} height={photo.h} onClick={() => goTo(index)} />
+                <img src={photo.src} alt={labels.alts[i] ?? labels.alt} width={photo.w} height={photo.h} loading="lazy" onClick={() => goTo(index)} />
               </li>
             );
           }),
