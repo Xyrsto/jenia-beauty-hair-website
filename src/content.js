@@ -8,6 +8,7 @@ export const CONTENT = {
     language: 'Idioma',
     hero: {
       eyebrow: 'Lisboa · Mafra · Setúbal',
+      photoAlt: 'Noiva a ser penteada e maquilhada na manhã do casamento',
       title: 'Penteados de noiva,',
       accent: 'com calma e intenção.',
       text: 'Um penteado pensado para si, para o seu vestido e para o dia inteiro. Onde estiver a preparar-se, vou ter consigo.',
@@ -16,6 +17,7 @@ export const CONTENT = {
     },
     about: {
       title: 'Uma manhã tranquila antes do sim',
+      photoAlt: 'Vestido de noiva pendurado à porta, entre folhas de bananeira',
       text: 'O dia do casamento começa muito antes da cerimónia. Quero que esse começo seja sereno: tempo para conversar, para ajustar cada detalhe e para se reconhecer ao espelho.',
       points: ['Natural e fiel ao seu estilo', 'Pensado para durar até à festa', 'No local onde se prepara'],
     },
@@ -28,7 +30,7 @@ export const CONTENT = {
       ],
       guests: { name: 'Convidadas & Madrinhas', price: '€60', features: ['Penteado personalizado no dia do evento', 'Inclui preparação, styling e fixação'] },
     },
-    gallery: { title: 'Galeria', text: 'Apanhados, semi-apanhados e ondas soltas.', soon: 'Fotografia em breve', alt: 'Penteado de noiva' },
+    gallery: { title: 'Galeria', text: 'Apanhados, semi-apanhados e ondas soltas.', alt: 'Penteado de noiva', previous: 'Foto anterior', next: 'Foto seguinte', photo: 'Foto' },
     process: {
       title: 'Como funciona',
       steps: [
@@ -57,6 +59,7 @@ export const CONTENT = {
     language: 'Language',
     hero: {
       eyebrow: 'Lisbon · Mafra · Setúbal',
+      photoAlt: 'Bride having her hair and make-up done on the wedding morning',
       title: 'Bridal hair,',
       accent: 'calm and considered.',
       text: 'A hairstyle designed around you, your dress and the whole day. Wherever you are getting ready, I come to you.',
@@ -65,6 +68,7 @@ export const CONTENT = {
     },
     about: {
       title: 'A quiet morning before “I do”',
+      photoAlt: 'Wedding dress hanging by the door, framed by banana leaves',
       text: 'The wedding day begins long before the ceremony. I want that beginning to be serene: time to talk, to adjust every detail and to recognise yourself in the mirror.',
       points: ['Natural and true to your style', 'Made to last into the party', 'Where you are getting ready'],
     },
@@ -77,7 +81,7 @@ export const CONTENT = {
       ],
       guests: { name: 'Guests & Bridesmaids', price: '€60', features: ['Personalised hairstyle on the day of the event', 'Includes preparation, styling and setting'] },
     },
-    gallery: { title: 'Gallery', text: 'Updos, half-up styles and loose waves.', soon: 'Photo coming soon', alt: 'Bridal hairstyle' },
+    gallery: { title: 'Gallery', text: 'Updos, half-up styles and loose waves.', alt: 'Bridal hairstyle', previous: 'Previous photo', next: 'Next photo', photo: 'Photo' },
     process: {
       title: 'How it works',
       steps: [

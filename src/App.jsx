@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { MotionConfig, motion } from 'framer-motion';
+import Carousel from './Carousel.jsx';
 import { CONTENT } from './content.js';
 import { INSTAGRAM, PHOTOS, WHATSAPP } from './config.js';
 
@@ -24,14 +25,6 @@ function Reveal({ children, delay = 0, className }) {
     >
       {children}
     </motion.div>
-  );
-}
-
-function Photo({ src, alt, label, className = '' }) {
-  return (
-    <div className={`photo ${className}`}>
-      {src ? <img src={src} alt={alt} loading="lazy" /> : <span>{label}</span>}
-    </div>
   );
 }
 
@@ -102,32 +95,36 @@ export default function App() {
 
       <main id="conteudo">
         <span id="top" />
-        <section className="wrap hero">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9 }}>
-            <p className="eyebrow">{t.hero.eyebrow}</p>
-            <h1>{t.hero.title} <em>{t.hero.accent}</em></h1>
-            <p className="lead">{t.hero.text}</p>
-            <div className="actions">
-              <External href={whatsappUrl} className="btn">{t.hero.whatsapp}</External>
-              <External href={instagramUrl} className="btn ghost">{t.hero.instagram}</External>
-            </div>
-          </motion.div>
-          <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1.4, delay: 0.2 }}>
-            <Photo src={PHOTOS.hero} alt={t.gallery.alt} label={t.gallery.soon} className="arch tall" />
-          </motion.div>
+        <section className="hero">
+          <div className="hero-media">
+            {PHOTOS.hero && <img src={PHOTOS.hero} alt={t.hero.photoAlt} fetchPriority="high" />}
+          </div>
+          <div className="wrap">
+            <motion.div className="hero-text" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9 }}>
+              <p className="eyebrow">{t.hero.eyebrow}</p>
+              <h1>{t.hero.title} <em>{t.hero.accent}</em></h1>
+              <p className="lead">{t.hero.text}</p>
+              <div className="actions">
+                <External href={whatsappUrl} className="btn">{t.hero.whatsapp}</External>
+                <External href={instagramUrl} className="btn ghost">{t.hero.instagram}</External>
+              </div>
+            </motion.div>
+          </div>
         </section>
 
-        <section id="about" className="wrap split">
-          <Reveal>
-            <Photo src={PHOTOS.about} alt={t.gallery.alt} label={t.gallery.soon} className="arch olive" />
-          </Reveal>
-          <Reveal delay={0.1}>
-            <h2>{t.about.title}</h2>
-            <p>{t.about.text}</p>
-            <ul className="points">
-              {t.about.points.map((point) => <li key={point}>{point}</li>)}
-            </ul>
-          </Reveal>
+        <section id="about" className="about">
+          <div className="about-media">
+            {PHOTOS.about && <img src={PHOTOS.about} alt={t.about.photoAlt} loading="lazy" />}
+          </div>
+          <div className="wrap">
+            <Reveal className="about-text">
+              <h2>{t.about.title}</h2>
+              <p>{t.about.text}</p>
+              <ul className="points">
+                {t.about.points.map((point) => <li key={point}>{point}</li>)}
+              </ul>
+            </Reveal>
+          </div>
         </section>
 
         <section id="services" className="band sand">
@@ -146,18 +143,14 @@ export default function App() {
           </div>
         </section>
 
-        <section id="gallery" className="wrap section">
-          <Reveal>
+        <section id="gallery" className="section">
+          <Reveal className="wrap gallery-head">
             <h2>{t.gallery.title}</h2>
             <p>{t.gallery.text}</p>
           </Reveal>
-          <div className="gallery">
-            {PHOTOS.gallery.map((src, i) => (
-              <Reveal key={i} delay={(i % 3) * 0.1}>
-                <Photo src={src} alt={`${t.gallery.alt} ${i + 1}`} label={t.gallery.soon} className={i % 2 ? 'olive' : ''} />
-              </Reveal>
-            ))}
-          </div>
+          <Reveal>
+            <Carousel photos={PHOTOS.gallery} labels={t.gallery} start={2} />
+          </Reveal>
         </section>
 
         <section id="process" className="band olive-band">
